@@ -1,966 +1,971 @@
 {
   "title": "Virtual Choir",
+  "language": {
+    "source": "English",
+    "target": "Chinese (Simplified)"
+  },
+  "structure_note": "Each sentence contains its Chinese translation first, followed by vocabulary items in their order of appearance. Phrase entries are meaningful expressions; word entries are individual vocabulary items. Phrase and word entries may overlap.",
   "sentences": [
     {
       "translation": "想象一下，当你独自待在家里时，有机会与数百人一起唱歌。",
       "english": "Imagine having the opportunity to sing together with hundreds of other people while you are at home alone.",
       "vocabulary": [
-        {
-          "english": "Imagine",
-          "chinese": "想象",
-          "type": "word"
-        },
-        {
-          "english": "having the opportunity to",
-          "chinese": "有机会做……",
-          "type": "phrase"
-        },
-        {
-          "english": "sing together with",
-          "chinese": "与……一起唱歌",
-          "type": "phrase"
-        },
-        {
-          "english": "hundreds of",
-          "chinese": "数百；成百上千",
-          "type": "phrase"
-        },
-        {
-          "english": "other people",
-          "chinese": "其他人",
-          "type": "phrase"
-        },
-        {
-          "english": "while",
-          "chinese": "当……的时候",
-          "type": "word"
-        },
-        {
-          "english": "at home",
-          "chinese": "在家",
-          "type": "phrase"
-        },
-        {
-          "english": "alone",
-          "chinese": "独自；单独",
-          "type": "word"
-        }
+        [
+          "Imagine",
+          "想象",
+          "word"
+        ],
+        [
+          "having the opportunity to",
+          "有机会做……",
+          "phrase"
+        ],
+        [
+          "sing together with",
+          "与……一起唱歌",
+          "phrase"
+        ],
+        [
+          "hundreds of",
+          "数百；成百上千",
+          "phrase"
+        ],
+        [
+          "other people",
+          "其他人",
+          "phrase"
+        ],
+        [
+          "while",
+          "当……的时候",
+          "word"
+        ],
+        [
+          "at home",
+          "在家",
+          "phrase"
+        ],
+        [
+          "alone",
+          "独自；单独",
+          "word"
+        ]
       ]
     },
     {
       "translation": "你可以通过虚拟合唱团做到这一点。",
       "english": "You can do this in a virtual choir.",
       "vocabulary": [
-        {
-          "english": "You can",
-          "chinese": "你可以",
-          "type": "phrase"
-        },
-        {
-          "english": "do this",
-          "chinese": "做到这一点",
-          "type": "phrase"
-        },
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        }
+        [
+          "You can",
+          "你可以",
+          "phrase"
+        ],
+        [
+          "do this",
+          "做到这一点",
+          "phrase"
+        ],
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "虚拟合唱团的成员在独自演唱时录制自己的视频。",
       "english": "Virtual choir members record themselves while they perform alone on video.",
       "vocabulary": [
-        {
-          "english": "Virtual choir members",
-          "chinese": "虚拟合唱团成员",
-          "type": "phrase"
-        },
-        {
-          "english": "record themselves",
-          "chinese": "录制他们自己的视频",
-          "type": "phrase"
-        },
-        {
-          "english": "while",
-          "chinese": "当……时",
-          "type": "word"
-        },
-        {
-          "english": "perform",
-          "chinese": "表演；演唱",
-          "type": "word"
-        },
-        {
-          "english": "alone",
-          "chinese": "独自",
-          "type": "word"
-        },
-        {
-          "english": "on video",
-          "chinese": "通过视频；以视频形式",
-          "type": "phrase"
-        }
+        [
+          "Virtual choir members",
+          "虚拟合唱团成员",
+          "phrase"
+        ],
+        [
+          "record themselves",
+          "录制他们自己的视频",
+          "phrase"
+        ],
+        [
+          "while",
+          "当……时",
+          "word"
+        ],
+        [
+          "perform",
+          "表演；演唱",
+          "word"
+        ],
+        [
+          "alone",
+          "独自",
+          "word"
+        ],
+        [
+          "on video",
+          "通过视频；以视频形式",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "这些视频被上传到互联网，然后被合并成一个你可以在网上观看的视频——这就是虚拟合唱团。",
       "english": "These videos are uploaded onto the Internet, and then they are put together into one video that you can see online — a virtual choir.",
       "vocabulary": [
-        {
-          "english": "These videos",
-          "chinese": "这些视频",
-          "type": "phrase"
-        },
-        {
-          "english": "are uploaded onto",
-          "chinese": "被上传到",
-          "type": "phrase"
-        },
-        {
-          "english": "the Internet",
-          "chinese": "互联网",
-          "type": "phrase"
-        },
-        {
-          "english": "and then",
-          "chinese": "然后",
-          "type": "phrase"
-        },
-        {
-          "english": "are put together",
-          "chinese": "被合并；被组合",
-          "type": "phrase"
-        },
-        {
-          "english": "into one video",
-          "chinese": "成为一个视频",
-          "type": "phrase"
-        },
-        {
-          "english": "that you can see online",
-          "chinese": "你可以在网上观看的",
-          "type": "phrase"
-        },
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        }
+        [
+          "These videos",
+          "这些视频",
+          "phrase"
+        ],
+        [
+          "are uploaded onto",
+          "被上传到",
+          "phrase"
+        ],
+        [
+          "the Internet",
+          "互联网",
+          "phrase"
+        ],
+        [
+          "and then",
+          "然后",
+          "phrase"
+        ],
+        [
+          "are put together",
+          "被合并；被组合",
+          "phrase"
+        ],
+        [
+          "into one video",
+          "成为一个视频",
+          "phrase"
+        ],
+        [
+          "that you can see online",
+          "你可以在网上观看的",
+          "phrase"
+        ],
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "任何人都可以在任何地方参加虚拟合唱团——你所需要的只是一台摄像机和一个互联网连接。",
       "english": "Anyone can take part in a virtual choir from anywhere — all you need is a video camera and an Internet connection.",
       "vocabulary": [
-        {
-          "english": "Anyone",
-          "chinese": "任何人",
-          "type": "word"
-        },
-        {
-          "english": "can take part in",
-          "chinese": "可以参加",
-          "type": "phrase"
-        },
-        {
-          "english": "a virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        },
-        {
-          "english": "from anywhere",
-          "chinese": "从任何地方",
-          "type": "phrase"
-        },
-        {
-          "english": "all you need is",
-          "chinese": "你所需要的只是",
-          "type": "phrase"
-        },
-        {
-          "english": "video camera",
-          "chinese": "摄像机；录像设备",
-          "type": "phrase"
-        },
-        {
-          "english": "Internet connection",
-          "chinese": "互联网连接",
-          "type": "phrase"
-        }
+        [
+          "Anyone",
+          "任何人",
+          "word"
+        ],
+        [
+          "can take part in",
+          "可以参加",
+          "phrase"
+        ],
+        [
+          "a virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ],
+        [
+          "from anywhere",
+          "从任何地方",
+          "phrase"
+        ],
+        [
+          "all you need is",
+          "你所需要的只是",
+          "phrase"
+        ],
+        [
+          "video camera",
+          "摄像机；录像设备",
+          "phrase"
+        ],
+        [
+          "Internet connection",
+          "互联网连接",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "你甚至不需要录音棚。",
       "english": "You do not even need a studio.",
       "vocabulary": [
-        {
-          "english": "do not even need",
-          "chinese": "甚至不需要",
-          "type": "phrase"
-        },
-        {
-          "english": "studio",
-          "chinese": "录音棚；工作室",
-          "type": "word"
-        }
+        [
+          "do not even need",
+          "甚至不需要",
+          "phrase"
+        ],
+        [
+          "studio",
+          "录音棚；工作室",
+          "word"
+        ]
       ]
     },
     {
       "translation": "虚拟合唱团帮助普通人彼此联系起来。",
       "english": "A virtual choir helps connect ordinary people together.",
       "vocabulary": [
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        },
-        {
-          "english": "helps",
-          "chinese": "帮助",
-          "type": "word"
-        },
-        {
-          "english": "connect ... together",
-          "chinese": "把……联系起来",
-          "type": "phrase"
-        },
-        {
-          "english": "ordinary people",
-          "chinese": "普通人",
-          "type": "phrase"
-        }
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ],
+        [
+          "helps",
+          "帮助",
+          "word"
+        ],
+        [
+          "connect ... together",
+          "把……联系起来",
+          "phrase"
+        ],
+        [
+          "ordinary people",
+          "普通人",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "许多人没有志趣相投的亲密朋友或联系人。",
       "english": "Many people do not have close friends or contacts who have the same interest in music.",
       "vocabulary": [
-        {
-          "english": "Many people",
-          "chinese": "许多人",
-          "type": "phrase"
-        },
-        {
-          "english": "do not have",
-          "chinese": "没有",
-          "type": "phrase"
-        },
-        {
-          "english": "close friends",
-          "chinese": "亲密朋友",
-          "type": "phrase"
-        },
-        {
-          "english": "or contacts",
-          "chinese": "或者联系人",
-          "type": "phrase"
-        },
-        {
-          "english": "who",
-          "chinese": "……的人（引导定语从句）",
-          "type": "word"
-        },
-        {
-          "english": "have the same interest in",
-          "chinese": "对……有相同的兴趣",
-          "type": "phrase"
-        },
-        {
-          "english": "music",
-          "chinese": "音乐",
-          "type": "word"
-        }
+        [
+          "Many people",
+          "许多人",
+          "phrase"
+        ],
+        [
+          "do not have",
+          "没有",
+          "phrase"
+        ],
+        [
+          "close friends",
+          "亲密朋友",
+          "phrase"
+        ],
+        [
+          "or contacts",
+          "或者联系人",
+          "phrase"
+        ],
+        [
+          "who",
+          "……的人（引导定语从句）",
+          "word"
+        ],
+        [
+          "have the same interest in",
+          "对……有相同的兴趣",
+          "phrase"
+        ],
+        [
+          "music",
+          "音乐",
+          "word"
+        ]
       ]
     },
     {
       "translation": "还有许多人没有机会加入当地的合唱团。",
       "english": "Many others do not have the chance to join a local choir.",
       "vocabulary": [
-        {
-          "english": "Many others",
-          "chinese": "还有许多人",
-          "type": "phrase"
-        },
-        {
-          "english": "do not have the chance to",
-          "chinese": "没有机会做……",
-          "type": "phrase"
-        },
-        {
-          "english": "join",
-          "chinese": "加入",
-          "type": "word"
-        },
-        {
-          "english": "local choir",
-          "chinese": "当地合唱团",
-          "type": "phrase"
-        }
+        [
+          "Many others",
+          "还有许多人",
+          "phrase"
+        ],
+        [
+          "do not have the chance to",
+          "没有机会做……",
+          "phrase"
+        ],
+        [
+          "join",
+          "加入",
+          "word"
+        ],
+        [
+          "local choir",
+          "当地合唱团",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "虚拟合唱团使他们能够将自己的声音与其他人的声音融合在一起，并成为全球大家庭的一员。",
       "english": "A virtual choir enables them to add their voices to those of other individuals and become part of the global community.",
       "vocabulary": [
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        },
-        {
-          "english": "enables them to",
-          "chinese": "使他们能够",
-          "type": "phrase"
-        },
-        {
-          "english": "add ... to",
-          "chinese": "把……添加到……；把……融入……",
-          "type": "phrase"
-        },
-        {
-          "english": "their voices",
-          "chinese": "他们的声音",
-          "type": "phrase"
-        },
-        {
-          "english": "those of other individuals",
-          "chinese": "其他人的声音",
-          "type": "phrase"
-        },
-        {
-          "english": "become part of",
-          "chinese": "成为……的一部分",
-          "type": "phrase"
-        },
-        {
-          "english": "global community",
-          "chinese": "全球大家庭；全球社区",
-          "type": "phrase"
-        }
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ],
+        [
+          "enables them to",
+          "使他们能够",
+          "phrase"
+        ],
+        [
+          "add ... to",
+          "把……添加到……；把……融入……",
+          "phrase"
+        ],
+        [
+          "their voices",
+          "他们的声音",
+          "phrase"
+        ],
+        [
+          "those of other individuals",
+          "其他人的声音",
+          "phrase"
+        ],
+        [
+          "become part of",
+          "成为……的一部分",
+          "phrase"
+        ],
+        [
+          "global community",
+          "全球大家庭；全球社区",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "事实证明，它对许多人的生活产生了积极的影响。",
       "english": "It has proved to be a positive influence on the lives of many people.",
       "vocabulary": [
-        {
-          "english": "has proved to be",
-          "chinese": "已经证明是；事实证明",
-          "type": "phrase"
-        },
-        {
-          "english": "positive influence",
-          "chinese": "积极的影响",
-          "type": "phrase"
-        },
-        {
-          "english": "on the lives of",
-          "chinese": "对……的生活",
-          "type": "phrase"
-        },
-        {
-          "english": "many people",
-          "chinese": "许多人",
-          "type": "phrase"
-        }
+        [
+          "has proved to be",
+          "已经证明是；事实证明",
+          "phrase"
+        ],
+        [
+          "positive influence",
+          "积极的影响",
+          "phrase"
+        ],
+        [
+          "on the lives of",
+          "对……的生活",
+          "phrase"
+        ],
+        [
+          "many people",
+          "许多人",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "正如一位虚拟合唱团成员所说：“音乐帮助我……忘记烦恼。有了音乐，我就变成了另一个人。”",
       "english": "As one virtual choir member said, “Music helps me to ... forget my problems. With music, I become someone else.”",
       "vocabulary": [
-        {
-          "english": "As ... said",
-          "chinese": "正如……所说",
-          "type": "phrase"
-        },
-        {
-          "english": "virtual choir member",
-          "chinese": "虚拟合唱团成员",
-          "type": "phrase"
-        },
-        {
-          "english": "Music helps me to",
-          "chinese": "音乐帮助我……",
-          "type": "phrase"
-        },
-        {
-          "english": "forget",
-          "chinese": "忘记",
-          "type": "word"
-        },
-        {
-          "english": "my problems",
-          "chinese": "我的烦恼；我的问题",
-          "type": "phrase"
-        },
-        {
-          "english": "With music",
-          "chinese": "有了音乐；伴随着音乐",
-          "type": "phrase"
-        },
-        {
-          "english": "become",
-          "chinese": "变成；成为",
-          "type": "word"
-        },
-        {
-          "english": "someone else",
-          "chinese": "另一个人",
-          "type": "phrase"
-        }
+        [
+          "As ... said",
+          "正如……所说",
+          "phrase"
+        ],
+        [
+          "virtual choir member",
+          "虚拟合唱团成员",
+          "phrase"
+        ],
+        [
+          "Music helps me to",
+          "音乐帮助我……",
+          "phrase"
+        ],
+        [
+          "forget",
+          "忘记",
+          "word"
+        ],
+        [
+          "my problems",
+          "我的烦恼；我的问题",
+          "phrase"
+        ],
+        [
+          "With music",
+          "有了音乐；伴随着音乐",
+          "phrase"
+        ],
+        [
+          "become",
+          "变成；成为",
+          "word"
+        ],
+        [
+          "someone else",
+          "另一个人",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "虚拟合唱团是屡获殊荣的作曲家和指挥家埃里克·惠特克的创意。",
       "english": "The virtual choir was the idea of award-winning composer and conductor Eric Whitacre.",
       "vocabulary": [
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        },
-        {
-          "english": "was the idea of",
-          "chinese": "是……的创意",
-          "type": "phrase"
-        },
-        {
-          "english": "award-winning",
-          "chinese": "获奖的",
-          "type": "word"
-        },
-        {
-          "english": "composer",
-          "chinese": "作曲家",
-          "type": "word"
-        },
-        {
-          "english": "and conductor",
-          "chinese": "以及指挥家",
-          "type": "phrase"
-        },
-        {
-          "english": "Eric Whitacre",
-          "chinese": "埃里克·惠特克",
-          "type": "name"
-        }
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ],
+        [
+          "was the idea of",
+          "是……的创意",
+          "phrase"
+        ],
+        [
+          "award-winning",
+          "获奖的",
+          "word"
+        ],
+        [
+          "composer",
+          "作曲家",
+          "word"
+        ],
+        [
+          "and conductor",
+          "以及指挥家",
+          "phrase"
+        ],
+        [
+          "Eric Whitacre",
+          "埃里克·惠特克",
+          "name"
+        ]
       ]
     },
     {
       "translation": "惠特克于1970年1月2日出生在美国，1988年开始在内华达大学学习音乐。",
       "english": "Born in the USA on 2 January 1970, Whitacre began studying music at the University of Nevada in 1988.",
       "vocabulary": [
-        {
-          "english": "Born in the USA",
-          "chinese": "出生于美国",
-          "type": "phrase"
-        },
-        {
-          "english": "on 2 January 1970",
-          "chinese": "于1970年1月2日",
-          "type": "phrase"
-        },
-        {
-          "english": "began studying",
-          "chinese": "开始学习",
-          "type": "phrase"
-        },
-        {
-          "english": "music",
-          "chinese": "音乐",
-          "type": "word"
-        },
-        {
-          "english": "at the University of Nevada",
-          "chinese": "在内华达大学",
-          "type": "phrase"
-        },
-        {
-          "english": "in 1988",
-          "chinese": "在1988年",
-          "type": "phrase"
-        }
+        [
+          "Born in the USA",
+          "出生于美国",
+          "phrase"
+        ],
+        [
+          "on 2 January 1970",
+          "于1970年1月2日",
+          "phrase"
+        ],
+        [
+          "began studying",
+          "开始学习",
+          "phrase"
+        ],
+        [
+          "music",
+          "音乐",
+          "word"
+        ],
+        [
+          "at the University of Nevada",
+          "在内华达大学",
+          "phrase"
+        ],
+        [
+          "in 1988",
+          "在1988年",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "当他为大学合唱团演唱时，他爱上了莫扎特的古典音乐。",
       "english": "He fell in love with Mozart’s classical music when he sang for the university choir.",
       "vocabulary": [
-        {
-          "english": "fell in love with",
-          "chinese": "爱上",
-          "type": "phrase"
-        },
-        {
-          "english": "Mozart’s",
-          "chinese": "莫扎特的",
-          "type": "word"
-        },
-        {
-          "english": "classical music",
-          "chinese": "古典音乐",
-          "type": "phrase"
-        },
-        {
-          "english": "when",
-          "chinese": "当……时",
-          "type": "word"
-        },
-        {
-          "english": "sang",
-          "chinese": "唱歌；演唱",
-          "type": "word"
-        },
-        {
-          "english": "for the university choir",
-          "chinese": "为大学合唱团演唱",
-          "type": "phrase"
-        }
+        [
+          "fell in love with",
+          "爱上",
+          "phrase"
+        ],
+        [
+          "Mozart’s",
+          "莫扎特的",
+          "word"
+        ],
+        [
+          "classical music",
+          "古典音乐",
+          "phrase"
+        ],
+        [
+          "when",
+          "当……时",
+          "word"
+        ],
+        [
+          "sang",
+          "唱歌；演唱",
+          "word"
+        ],
+        [
+          "for the university choir",
+          "为大学合唱团演唱",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "受到这段音乐的感动，他说：“那就像第一次看见色彩一样。”",
       "english": "Moved by this music, he said, “It was like seeing color for the first time.”",
       "vocabulary": [
-        {
-          "english": "Moved by",
-          "chinese": "被……感动",
-          "type": "phrase"
-        },
-        {
-          "english": "this music",
-          "chinese": "这段音乐",
-          "type": "phrase"
-        },
-        {
-          "english": "he said",
-          "chinese": "他说",
-          "type": "phrase"
-        },
-        {
-          "english": "It was like",
-          "chinese": "这就像",
-          "type": "phrase"
-        },
-        {
-          "english": "seeing color",
-          "chinese": "看到色彩",
-          "type": "phrase"
-        },
-        {
-          "english": "for the first time",
-          "chinese": "第一次",
-          "type": "phrase"
-        }
+        [
+          "Moved by",
+          "被……感动",
+          "phrase"
+        ],
+        [
+          "this music",
+          "这段音乐",
+          "phrase"
+        ],
+        [
+          "he said",
+          "他说",
+          "phrase"
+        ],
+        [
+          "It was like",
+          "这就像",
+          "phrase"
+        ],
+        [
+          "seeing color",
+          "看到色彩",
+          "phrase"
+        ],
+        [
+          "for the first time",
+          "第一次",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "他于1995年大学毕业，随后于1997年在纽约的茱莉亚学院获得音乐作曲硕士学位。",
       "english": "He graduated from university in 1995, and then received a master’s degree in musical composition from the Juilliard School in New York in 1997.",
       "vocabulary": [
-        {
-          "english": "graduated from university",
-          "chinese": "大学毕业",
-          "type": "phrase"
-        },
-        {
-          "english": "in 1995",
-          "chinese": "在1995年",
-          "type": "phrase"
-        },
-        {
-          "english": "and then",
-          "chinese": "然后；随后",
-          "type": "phrase"
-        },
-        {
-          "english": "received",
-          "chinese": "获得",
-          "type": "word"
-        },
-        {
-          "english": "a master’s degree",
-          "chinese": "硕士学位",
-          "type": "phrase"
-        },
-        {
-          "english": "in musical composition",
-          "chinese": "音乐作曲专业",
-          "type": "phrase"
-        },
-        {
-          "english": "from the Juilliard School",
-          "chinese": "从茱莉亚学院；在茱莉亚学院",
-          "type": "phrase"
-        },
-        {
-          "english": "in New York",
-          "chinese": "在纽约",
-          "type": "phrase"
-        },
-        {
-          "english": "in 1997",
-          "chinese": "在1997年",
-          "type": "phrase"
-        }
+        [
+          "graduated from university",
+          "大学毕业",
+          "phrase"
+        ],
+        [
+          "in 1995",
+          "在1995年",
+          "phrase"
+        ],
+        [
+          "and then",
+          "然后；随后",
+          "phrase"
+        ],
+        [
+          "received",
+          "获得",
+          "word"
+        ],
+        [
+          "a master’s degree",
+          "硕士学位",
+          "phrase"
+        ],
+        [
+          "in musical composition",
+          "音乐作曲专业",
+          "phrase"
+        ],
+        [
+          "from the Juilliard School",
+          "来自茱莉亚学院",
+          "phrase"
+        ],
+        [
+          "in New York",
+          "在纽约",
+          "phrase"
+        ],
+        [
+          "in 1997",
+          "在1997年",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "在接下来的10年里，惠特克的原创作品开始在合唱团和歌手中变得相当受欢迎。",
       "english": "Over the next 10 years, Whitacre’s original compositions began to become quite popular among choirs and singers.",
       "vocabulary": [
-        {
-          "english": "Over the next 10 years",
-          "chinese": "在接下来的10年里",
-          "type": "phrase"
-        },
-        {
-          "english": "original compositions",
-          "chinese": "原创作品",
-          "type": "phrase"
-        },
-        {
-          "english": "began to",
-          "chinese": "开始",
-          "type": "phrase"
-        },
-        {
-          "english": "become",
-          "chinese": "变得",
-          "type": "word"
-        },
-        {
-          "english": "quite popular",
-          "chinese": "相当受欢迎",
-          "type": "phrase"
-        },
-        {
-          "english": "among",
-          "chinese": "在……之中",
-          "type": "word"
-        },
-        {
-          "english": "choirs and singers",
-          "chinese": "合唱团和歌手",
-          "type": "phrase"
-        }
+        [
+          "Over the next 10 years",
+          "在接下来的10年里",
+          "phrase"
+        ],
+        [
+          "original compositions",
+          "原创作品",
+          "phrase"
+        ],
+        [
+          "began to",
+          "开始",
+          "phrase"
+        ],
+        [
+          "become",
+          "变得",
+          "word"
+        ],
+        [
+          "quite popular",
+          "相当受欢迎",
+          "phrase"
+        ],
+        [
+          "among",
+          "在……之中",
+          "word"
+        ],
+        [
+          "choirs and singers",
+          "合唱团和歌手",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "这促成了虚拟合唱团的诞生。",
       "english": "This led to the creation of the virtual choir.",
       "vocabulary": [
-        {
-          "english": "This",
-          "chinese": "这",
-          "type": "word"
-        },
-        {
-          "english": "led to",
-          "chinese": "促成；导致",
-          "type": "phrase"
-        },
-        {
-          "english": "the creation of",
-          "chinese": "……的诞生；……的创建",
-          "type": "phrase"
-        },
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        }
+        [
+          "This",
+          "这",
+          "word"
+        ],
+        [
+          "led to",
+          "促成；导致",
+          "phrase"
+        ],
+        [
+          "the creation of",
+          "……的诞生；……的创建",
+          "phrase"
+        ],
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "2009年，惠特克收到了一段女孩演唱他某部作品的视频。",
       "english": "In 2009, Whitacre received a video of a girl who was singing one of his works.",
       "vocabulary": [
-        {
-          "english": "In 2009",
-          "chinese": "在2009年",
-          "type": "phrase"
-        },
-        {
-          "english": "received",
-          "chinese": "收到",
-          "type": "word"
-        },
-        {
-          "english": "a video of",
-          "chinese": "一段……的视频",
-          "type": "phrase"
-        },
-        {
-          "english": "a girl",
-          "chinese": "一个女孩",
-          "type": "phrase"
-        },
-        {
-          "english": "who was singing",
-          "chinese": "正在演唱……的",
-          "type": "phrase"
-        },
-        {
-          "english": "one of his works",
-          "chinese": "他的作品之一",
-          "type": "phrase"
-        }
+        [
+          "In 2009",
+          "在2009年",
+          "phrase"
+        ],
+        [
+          "received",
+          "收到",
+          "word"
+        ],
+        [
+          "a video of",
+          "一段……的视频",
+          "phrase"
+        ],
+        [
+          "a girl",
+          "一个女孩",
+          "phrase"
+        ],
+        [
+          "who was singing",
+          "正在演唱……的",
+          "phrase"
+        ],
+        [
+          "one of his works",
+          "他的作品之一",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "受到启发后，他邀请粉丝们制作视频，然后他将这些视频合并成一场演出。",
       "english": "Inspired, he asked his fans to make videos, which he then joined together into one performance.",
       "vocabulary": [
-        {
-          "english": "Inspired",
-          "chinese": "受到启发",
-          "type": "word"
-        },
-        {
-          "english": "asked his fans to",
-          "chinese": "邀请/要求他的粉丝……",
-          "type": "phrase"
-        },
-        {
-          "english": "make videos",
-          "chinese": "制作视频",
-          "type": "phrase"
-        },
-        {
-          "english": "which",
-          "chinese": "这些视频（引导定语从句）",
-          "type": "word"
-        },
-        {
-          "english": "then",
-          "chinese": "然后",
-          "type": "word"
-        },
-        {
-          "english": "joined together",
-          "chinese": "合并在一起",
-          "type": "phrase"
-        },
-        {
-          "english": "into one performance",
-          "chinese": "成为一场演出",
-          "type": "phrase"
-        }
+        [
+          "Inspired",
+          "受到启发",
+          "word"
+        ],
+        [
+          "asked his fans to",
+          "邀请/要求他的粉丝……",
+          "phrase"
+        ],
+        [
+          "make videos",
+          "制作视频",
+          "phrase"
+        ],
+        [
+          "which",
+          "这些视频（引导定语从句）",
+          "word"
+        ],
+        [
+          "then",
+          "然后",
+          "word"
+        ],
+        [
+          "joined together",
+          "合并在一起",
+          "phrase"
+        ],
+        [
+          "into one performance",
+          "成为一场演出",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "他的第一个虚拟合唱团“Lux Aurumque”有来自12个不同国家的185名歌手。",
       "english": "His first virtual choir, “Lux Aurumque”, had 185 singers from 12 different countries.",
       "vocabulary": [
-        {
-          "english": "His first",
-          "chinese": "他的第一个",
-          "type": "phrase"
-        },
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        },
-        {
-          "english": "Lux Aurumque",
-          "chinese": "《光与金》（作品名）",
-          "type": "name"
-        },
-        {
-          "english": "had",
-          "chinese": "有；拥有",
-          "type": "word"
-        },
-        {
-          "english": "185 singers",
-          "chinese": "185名歌手",
-          "type": "phrase"
-        },
-        {
-          "english": "from",
-          "chinese": "来自",
-          "type": "word"
-        },
-        {
-          "english": "12 different countries",
-          "chinese": "12个不同的国家",
-          "type": "phrase"
-        }
+        [
+          "His first",
+          "他的第一个",
+          "phrase"
+        ],
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ],
+        [
+          "Lux Aurumque",
+          "《光与金》（作品名）",
+          "name"
+        ],
+        [
+          "had",
+          "有；拥有",
+          "word"
+        ],
+        [
+          "185 singers",
+          "185名歌手",
+          "phrase"
+        ],
+        [
+          "from",
+          "来自",
+          "word"
+        ],
+        [
+          "12 different countries",
+          "12个不同的国家",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "它在互联网上获得了数百万次观看。",
       "english": "It has received millions of views on the Internet.",
       "vocabulary": [
-        {
-          "english": "has received",
-          "chinese": "已经获得",
-          "type": "phrase"
-        },
-        {
-          "english": "millions of",
-          "chinese": "数百万",
-          "type": "phrase"
-        },
-        {
-          "english": "views",
-          "chinese": "观看次数",
-          "type": "word"
-        },
-        {
-          "english": "on the Internet",
-          "chinese": "在互联网上",
-          "type": "phrase"
-        }
+        [
+          "has received",
+          "已经获得",
+          "phrase"
+        ],
+        [
+          "millions of",
+          "数百万",
+          "phrase"
+        ],
+        [
+          "views",
+          "观看次数",
+          "word"
+        ],
+        [
+          "on the Internet",
+          "在互联网上",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "从那以后，虚拟合唱团已经成为一种全球性的现象。",
       "english": "Since then, the virtual choir has become a worldwide phenomenon.",
       "vocabulary": [
-        {
-          "english": "Since then",
-          "chinese": "从那以后",
-          "type": "phrase"
-        },
-        {
-          "english": "has become",
-          "chinese": "已经成为",
-          "type": "phrase"
-        },
-        {
-          "english": "worldwide",
-          "chinese": "全球的",
-          "type": "word"
-        },
-        {
-          "english": "phenomenon",
-          "chinese": "现象",
-          "type": "word"
-        }
+        [
+          "Since then",
+          "从那以后",
+          "phrase"
+        ],
+        [
+          "has become",
+          "已经成为",
+          "phrase"
+        ],
+        [
+          "worldwide",
+          "全球的",
+          "word"
+        ],
+        [
+          "phenomenon",
+          "现象",
+          "word"
+        ]
       ]
     },
     {
       "translation": "惠特克接下来的尝试是联合国儿童基金会虚拟青年合唱团，该合唱团于2014年7月23日在英国首次登台演出。",
       "english": "Whitacre’s next effort was the Virtual Youth Choir for UNICEF, which was first seen on stage on 23 July 2014 in the UK.",
       "vocabulary": [
-        {
-          "english": "Whitacre’s next effort",
-          "chinese": "惠特克接下来的尝试",
-          "type": "phrase"
-        },
-        {
-          "english": "Virtual Youth Choir",
-          "chinese": "虚拟青年合唱团",
-          "type": "phrase"
-        },
-        {
-          "english": "for UNICEF",
-          "chinese": "为联合国儿童基金会",
-          "type": "phrase"
-        },
-        {
-          "english": "which",
-          "chinese": "该合唱团（引导定语从句）",
-          "type": "word"
-        },
-        {
-          "english": "was first seen on stage",
-          "chinese": "首次登台演出",
-          "type": "phrase"
-        },
-        {
-          "english": "on 23 July 2014",
-          "chinese": "于2014年7月23日",
-          "type": "phrase"
-        },
-        {
-          "english": "in the UK",
-          "chinese": "在英国",
-          "type": "phrase"
-        }
+        [
+          "Whitacre’s next effort",
+          "惠特克接下来的尝试",
+          "phrase"
+        ],
+        [
+          "Virtual Youth Choir",
+          "虚拟青年合唱团",
+          "phrase"
+        ],
+        [
+          "for UNICEF",
+          "为联合国儿童基金会",
+          "phrase"
+        ],
+        [
+          "which",
+          "该合唱团（引导定语从句）",
+          "word"
+        ],
+        [
+          "was first seen on stage",
+          "首次登台演出",
+          "phrase"
+        ],
+        [
+          "on 23 July 2014",
+          "于2014年7月23日",
+          "phrase"
+        ],
+        [
+          "in the UK",
+          "在英国",
+          "phrase"
+        ]
       ]
     },
     {
       "translation": "总共有来自80个国家的2,292名年轻人参与演唱了惠特克的歌曲《What If》。",
       "english": "Altogether, 2,292 young people from 80 countries joined in to sing Whitacre’s song “What If”.",
       "vocabulary": [
-        {
-          "english": "Altogether",
-          "chinese": "总共；合计",
-          "type": "word"
-        },
-        {
-          "english": "2,292 young people",
-          "chinese": "2,292名年轻人",
-          "type": "phrase"
-        },
-        {
-          "english": "from 80 countries",
-          "chinese": "来自80个国家",
-          "type": "phrase"
-        },
-        {
-          "english": "joined in",
-          "chinese": "参与；加入",
-          "type": "phrase"
-        },
-        {
-          "english": "to sing",
-          "chinese": "去演唱",
-          "type": "phrase"
-        },
-        {
-          "english": "Whitacre’s song",
-          "chinese": "惠特克的歌曲",
-          "type": "phrase"
-        },
-        {
-          "english": "What If",
-          "chinese": "《如果……会怎样》（歌名）",
-          "type": "name"
-        }
+        [
+          "Altogether",
+          "总共；合计",
+          "word"
+        ],
+        [
+          "2,292 young people",
+          "2,292名年轻人",
+          "phrase"
+        ],
+        [
+          "from 80 countries",
+          "来自80个国家",
+          "phrase"
+        ],
+        [
+          "joined in",
+          "参与；加入",
+          "phrase"
+        ],
+        [
+          "to sing",
+          "去演唱",
+          "phrase"
+        ],
+        [
+          "Whitacre’s song",
+          "惠特克的歌曲",
+          "phrase"
+        ],
+        [
+          "What If",
+          "《如果……会怎样》（歌名）",
+          "name"
+        ]
       ]
     },
     {
       "translation": "虚拟合唱团是一种很棒的方式，让世界各地的人们用同一个声音歌唱，从而让世界变得更加美好。",
       "english": "The virtual choir is a wonderful way for people around the world to sing with one voice and thus make the world a better place.",
       "vocabulary": [
-        {
-          "english": "virtual choir",
-          "chinese": "虚拟合唱团",
-          "type": "phrase"
-        },
-        {
-          "english": "a wonderful way",
-          "chinese": "一种很棒的方式",
-          "type": "phrase"
-        },
-        {
-          "english": "people around the world",
-          "chinese": "世界各地的人们",
-          "type": "phrase"
-        },
-        {
-          "english": "sing with one voice",
-          "chinese": "用同一个声音歌唱；齐声歌唱",
-          "type": "phrase"
-        },
-        {
-          "english": "thus",
-          "chinese": "因此；从而",
-          "type": "word"
-        },
-        {
-          "english": "make the world a better place",
-          "chinese": "让世界变得更美好",
-          "type": "phrase"
-        }
+        [
+          "virtual choir",
+          "虚拟合唱团",
+          "phrase"
+        ],
+        [
+          "a wonderful way",
+          "一种很棒的方式",
+          "phrase"
+        ],
+        [
+          "people around the world",
+          "世界各地的人们",
+          "phrase"
+        ],
+        [
+          "sing with one voice",
+          "用同一个声音歌唱；齐声歌唱",
+          "phrase"
+        ],
+        [
+          "thus",
+          "因此；从而",
+          "word"
+        ],
+        [
+          "make the world a better place",
+          "让世界变得更美好",
+          "phrase"
+        ]
       ]
     }
   ]
