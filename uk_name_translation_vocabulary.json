@@ -1,1351 +1,966 @@
 {
-  "title": "What's in a Name? — Sentence-by-sentence Chinese Translation and Vocabulary",
-  "language": {
-    "source": "English",
-    "target": "Chinese (Simplified)"
-  },
-  "structure_note": "Each sentence contains its Chinese translation first, followed by vocabulary items in their order of appearance. Phrase entries are meaningful expressions; word entries are individual vocabulary items. Phrase and word entries may overlap.",
+  "title": "Virtual Choir",
   "sentences": [
     {
-      "translation": "英国（the United Kingdom）、大不列颠（Great Britain）、不列颠（Britain）和英格兰（England）——许多人都分不清这些不同名称的含义。",
-      "english": "The United Kingdom, Great Britain, Britain, England – many people are confused by what these different names mean?",
+      "translation": "想象一下，当你独自待在家里时，有机会与数百人一起唱歌。",
+      "english": "Imagine having the opportunity to sing together with hundreds of other people while you are at home alone.",
       "vocabulary": [
-        [
-          "The United Kingdom",
-          "联合王国；英国",
-          "phrase"
-        ],
-        [
-          "Great Britain",
-          "大不列颠",
-          "phrase"
-        ],
-        [
-          "Britain",
-          "不列颠；英国",
-          "word"
-        ],
-        [
-          "England",
-          "英格兰",
-          "word"
-        ],
-        [
-          "many people",
-          "许多人",
-          "phrase"
-        ],
-        [
-          "are confused by",
-          "对……感到困惑；分不清",
-          "phrase"
-        ],
-        [
-          "what ... mean",
-          "……是什么意思",
-          "phrase"
-        ],
-        [
-          "different",
-          "不同的",
-          "word"
-        ],
-        [
-          "names",
-          "名称；名字",
-          "word"
-        ]
+        {
+          "english": "Imagine",
+          "chinese": "想象",
+          "type": "word"
+        },
+        {
+          "english": "having the opportunity to",
+          "chinese": "有机会做……",
+          "type": "phrase"
+        },
+        {
+          "english": "sing together with",
+          "chinese": "与……一起唱歌",
+          "type": "phrase"
+        },
+        {
+          "english": "hundreds of",
+          "chinese": "数百；成百上千",
+          "type": "phrase"
+        },
+        {
+          "english": "other people",
+          "chinese": "其他人",
+          "type": "phrase"
+        },
+        {
+          "english": "while",
+          "chinese": "当……的时候",
+          "type": "word"
+        },
+        {
+          "english": "at home",
+          "chinese": "在家",
+          "type": "phrase"
+        },
+        {
+          "english": "alone",
+          "chinese": "独自；单独",
+          "type": "word"
+        }
       ]
     },
     {
-      "translation": "那么，它们之间究竟有什么区别呢？",
-      "english": "So what is the difference between them, if any?",
+      "translation": "你可以通过虚拟合唱团做到这一点。",
+      "english": "You can do this in a virtual choir.",
       "vocabulary": [
-        [
-          "So",
-          "那么；所以",
-          "word"
-        ],
-        [
-          "what is ...",
-          "……是什么",
-          "phrase"
-        ],
-        [
-          "the difference between",
-          "……之间的区别",
-          "phrase"
-        ],
-        [
-          "them",
-          "它们；他们",
-          "word"
-        ],
-        [
-          "if any",
-          "如果有的话；究竟是否存在",
-          "phrase"
-        ]
+        {
+          "english": "You can",
+          "chinese": "你可以",
+          "type": "phrase"
+        },
+        {
+          "english": "do this",
+          "chinese": "做到这一点",
+          "type": "phrase"
+        },
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "了解一点英国历史，就能帮助你解开这个谜题。",
-      "english": "Getting to know a little bit about British history will help you solve this puzzle.",
+      "translation": "虚拟合唱团的成员在独自演唱时录制自己的视频。",
+      "english": "Virtual choir members record themselves while they perform alone on video.",
       "vocabulary": [
-        [
-          "Getting to know",
-          "了解；认识",
-          "phrase"
-        ],
-        [
-          "a little bit",
-          "一点儿",
-          "phrase"
-        ],
-        [
-          "about",
-          "关于",
-          "word"
-        ],
-        [
-          "British history",
-          "英国历史",
-          "phrase"
-        ],
-        [
-          "will help you",
-          "将帮助你",
-          "phrase"
-        ],
-        [
-          "solve",
-          "解决；解开",
-          "word"
-        ],
-        [
-          "this puzzle",
-          "这个谜题",
-          "phrase"
-        ]
+        {
+          "english": "Virtual choir members",
+          "chinese": "虚拟合唱团成员",
+          "type": "phrase"
+        },
+        {
+          "english": "record themselves",
+          "chinese": "录制他们自己的视频",
+          "type": "phrase"
+        },
+        {
+          "english": "while",
+          "chinese": "当……时",
+          "type": "word"
+        },
+        {
+          "english": "perform",
+          "chinese": "表演；演唱",
+          "type": "word"
+        },
+        {
+          "english": "alone",
+          "chinese": "独自",
+          "type": "word"
+        },
+        {
+          "english": "on video",
+          "chinese": "通过视频；以视频形式",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "在16世纪，邻近的威尔士被并入英格兰王国。",
-      "english": "In the 16th century, the nearby country of Wales was joined to the Kingdom of England.",
+      "translation": "这些视频被上传到互联网，然后被合并成一个你可以在网上观看的视频——这就是虚拟合唱团。",
+      "english": "These videos are uploaded onto the Internet, and then they are put together into one video that you can see online — a virtual choir.",
       "vocabulary": [
-        [
-          "In the 16th century",
-          "在16世纪",
-          "phrase"
-        ],
-        [
-          "nearby",
-          "附近的；邻近的",
-          "word"
-        ],
-        [
-          "country",
-          "国家",
-          "word"
-        ],
-        [
-          "Wales",
-          "威尔士",
-          "word"
-        ],
-        [
-          "was joined to",
-          "被并入；与……合并",
-          "phrase"
-        ],
-        [
-          "the Kingdom of England",
-          "英格兰王国",
-          "phrase"
-        ]
+        {
+          "english": "These videos",
+          "chinese": "这些视频",
+          "type": "phrase"
+        },
+        {
+          "english": "are uploaded onto",
+          "chinese": "被上传到",
+          "type": "phrase"
+        },
+        {
+          "english": "the Internet",
+          "chinese": "互联网",
+          "type": "phrase"
+        },
+        {
+          "english": "and then",
+          "chinese": "然后",
+          "type": "phrase"
+        },
+        {
+          "english": "are put together",
+          "chinese": "被合并；被组合",
+          "type": "phrase"
+        },
+        {
+          "english": "into one video",
+          "chinese": "成为一个视频",
+          "type": "phrase"
+        },
+        {
+          "english": "that you can see online",
+          "chinese": "你可以在网上观看的",
+          "type": "phrase"
+        },
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "后来，在18世纪，苏格兰也加入其中，由此建立了大不列颠王国。",
-      "english": "Later, in the 18th century, the country Scotland was joined to create the Kingdom of Great Britain.",
+      "translation": "任何人都可以在任何地方参加虚拟合唱团——你所需要的只是一台摄像机和一个互联网连接。",
+      "english": "Anyone can take part in a virtual choir from anywhere — all you need is a video camera and an Internet connection.",
       "vocabulary": [
-        [
-          "Later",
-          "后来；之后",
-          "word"
-        ],
-        [
-          "in the 18th century",
-          "在18世纪",
-          "phrase"
-        ],
-        [
-          "the country Scotland",
-          "苏格兰这个国家",
-          "phrase"
-        ],
-        [
-          "was joined",
-          "被合并；加入",
-          "phrase"
-        ],
-        [
-          "to create",
-          "从而建立；为了创建",
-          "phrase"
-        ],
-        [
-          "the Kingdom of Great Britain",
-          "大不列颠王国",
-          "phrase"
-        ]
+        {
+          "english": "Anyone",
+          "chinese": "任何人",
+          "type": "word"
+        },
+        {
+          "english": "can take part in",
+          "chinese": "可以参加",
+          "type": "phrase"
+        },
+        {
+          "english": "a virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        },
+        {
+          "english": "from anywhere",
+          "chinese": "从任何地方",
+          "type": "phrase"
+        },
+        {
+          "english": "all you need is",
+          "chinese": "你所需要的只是",
+          "type": "phrase"
+        },
+        {
+          "english": "video camera",
+          "chinese": "摄像机；录像设备",
+          "type": "phrase"
+        },
+        {
+          "english": "Internet connection",
+          "chinese": "互联网连接",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "到了19世纪，爱尔兰王国也被并入，形成了大不列颠及爱尔兰联合王国。",
-      "english": "In the 19th century, the Kingdom of Ireland was added to create the United Kingdom of Great Britain and Ireland.",
+      "translation": "你甚至不需要录音棚。",
+      "english": "You do not even need a studio.",
       "vocabulary": [
-        [
-          "In the 19th century",
-          "在19世纪",
-          "phrase"
-        ],
-        [
-          "the Kingdom of Ireland",
-          "爱尔兰王国",
-          "phrase"
-        ],
-        [
-          "was added",
-          "被加入；被并入",
-          "phrase"
-        ],
-        [
-          "to create",
-          "从而形成；以建立",
-          "phrase"
-        ],
-        [
-          "the United Kingdom of Great Britain and Ireland",
-          "大不列颠及爱尔兰联合王国",
-          "phrase"
-        ]
+        {
+          "english": "do not even need",
+          "chinese": "甚至不需要",
+          "type": "phrase"
+        },
+        {
+          "english": "studio",
+          "chinese": "录音棚；工作室",
+          "type": "word"
+        }
       ]
     },
     {
-      "translation": "最后，在20世纪，爱尔兰南部脱离了英国，最终形成了我们今天所知道的正式国名——大不列颠及北爱尔兰联合王国。",
-      "english": "Finally, in the 20th century, the southern part of Ireland broke away from the UK, which resulted in the full name we have today: the United Kingdom of Great Britain and Northern Ireland.",
+      "translation": "虚拟合唱团帮助普通人彼此联系起来。",
+      "english": "A virtual choir helps connect ordinary people together.",
       "vocabulary": [
-        [
-          "Finally",
-          "最后；最终",
-          "word"
-        ],
-        [
-          "in the 20th century",
-          "在20世纪",
-          "phrase"
-        ],
-        [
-          "the southern part of",
-          "……的南部",
-          "phrase"
-        ],
-        [
-          "Ireland",
-          "爱尔兰",
-          "word"
-        ],
-        [
-          "broke away from",
-          "脱离；脱离……而独立",
-          "phrase"
-        ],
-        [
-          "the UK",
-          "英国；联合王国",
-          "phrase"
-        ],
-        [
-          "which resulted in",
-          "这导致了；由此形成",
-          "phrase"
-        ],
-        [
-          "the full name",
-          "全称；正式名称",
-          "phrase"
-        ],
-        [
-          "we have today",
-          "我们今天使用的",
-          "phrase"
-        ],
-        [
-          "the United Kingdom of Great Britain and Northern Ireland",
-          "大不列颠及北爱尔兰联合王国",
-          "phrase"
-        ]
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        },
+        {
+          "english": "helps",
+          "chinese": "帮助",
+          "type": "word"
+        },
+        {
+          "english": "connect ... together",
+          "chinese": "把……联系起来",
+          "type": "phrase"
+        },
+        {
+          "english": "ordinary people",
+          "chinese": "普通人",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "大多数人通常使用它的简称：“联合王国”或“英国”（the UK）。",
-      "english": "Most people just use the shortened name: “the United Kingdom” or “the UK”.",
+      "translation": "许多人没有志趣相投的亲密朋友或联系人。",
+      "english": "Many people do not have close friends or contacts who have the same interest in music.",
       "vocabulary": [
-        [
-          "Most people",
-          "大多数人",
-          "phrase"
-        ],
-        [
-          "just",
-          "只是；通常（此处表示简化表达）",
-          "word"
-        ],
-        [
-          "use",
-          "使用",
-          "word"
-        ],
-        [
-          "the shortened name",
-          "简称",
-          "phrase"
-        ],
-        [
-          "or",
-          "或者",
-          "word"
-        ]
+        {
+          "english": "Many people",
+          "chinese": "许多人",
+          "type": "phrase"
+        },
+        {
+          "english": "do not have",
+          "chinese": "没有",
+          "type": "phrase"
+        },
+        {
+          "english": "close friends",
+          "chinese": "亲密朋友",
+          "type": "phrase"
+        },
+        {
+          "english": "or contacts",
+          "chinese": "或者联系人",
+          "type": "phrase"
+        },
+        {
+          "english": "who",
+          "chinese": "……的人（引导定语从句）",
+          "type": "word"
+        },
+        {
+          "english": "have the same interest in",
+          "chinese": "对……有相同的兴趣",
+          "type": "phrase"
+        },
+        {
+          "english": "music",
+          "chinese": "音乐",
+          "type": "word"
+        }
       ]
     },
     {
-      "translation": "来自英国的人被称为“英国人”（British），因此，英国也常常被称为不列颠或大不列颠。",
-      "english": "People from the UK are called “British”, which means the UK is also often referred to as Britain or Great Britain.",
+      "translation": "还有许多人没有机会加入当地的合唱团。",
+      "english": "Many others do not have the chance to join a local choir.",
       "vocabulary": [
-        [
-          "People from the UK",
-          "来自英国的人",
-          "phrase"
-        ],
-        [
-          "are called",
-          "被称为；被叫作",
-          "phrase"
-        ],
-        [
-          "British",
-          "英国人；英国的",
-          "word"
-        ],
-        [
-          "which means",
-          "这意味着；也就是说",
-          "phrase"
-        ],
-        [
-          "also",
-          "也",
-          "word"
-        ],
-        [
-          "often",
-          "经常；常常",
-          "word"
-        ],
-        [
-          "be referred to as",
-          "被称作；被称为",
-          "phrase"
-        ],
-        [
-          "Britain",
-          "不列颠；英国",
-          "word"
-        ],
-        [
-          "Great Britain",
-          "大不列颠",
-          "phrase"
-        ]
+        {
+          "english": "Many others",
+          "chinese": "还有许多人",
+          "type": "phrase"
+        },
+        {
+          "english": "do not have the chance to",
+          "chinese": "没有机会做……",
+          "type": "phrase"
+        },
+        {
+          "english": "join",
+          "chinese": "加入",
+          "type": "word"
+        },
+        {
+          "english": "local choir",
+          "chinese": "当地合唱团",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "组成英国的四个国家在某些方面相互合作。",
-      "english": "The four countries that belong to the United Kingdom work together in some areas.",
+      "translation": "虚拟合唱团使他们能够将自己的声音与其他人的声音融合在一起，并成为全球大家庭的一员。",
+      "english": "A virtual choir enables them to add their voices to those of other individuals and become part of the global community.",
       "vocabulary": [
-        [
-          "The four countries",
-          "四个国家",
-          "phrase"
-        ],
-        [
-          "that belong to",
-          "属于……的",
-          "phrase"
-        ],
-        [
-          "the United Kingdom",
-          "联合王国；英国",
-          "phrase"
-        ],
-        [
-          "work together",
-          "共同合作；一起工作",
-          "phrase"
-        ],
-        [
-          "in some areas",
-          "在某些方面；在一些领域",
-          "phrase"
-        ]
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        },
+        {
+          "english": "enables them to",
+          "chinese": "使他们能够",
+          "type": "phrase"
+        },
+        {
+          "english": "add ... to",
+          "chinese": "把……添加到……；把……融入……",
+          "type": "phrase"
+        },
+        {
+          "english": "their voices",
+          "chinese": "他们的声音",
+          "type": "phrase"
+        },
+        {
+          "english": "those of other individuals",
+          "chinese": "其他人的声音",
+          "type": "phrase"
+        },
+        {
+          "english": "become part of",
+          "chinese": "成为……的一部分",
+          "type": "phrase"
+        },
+        {
+          "english": "global community",
+          "chinese": "全球大家庭；全球社区",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "它们使用同一面国旗，这面旗帜被称为“米字旗”（Union Jack），同时也拥有共同的货币和军事防御体系。",
-      "english": "They use the same flag, known as the Union Jack, as well as share the same currency and military defence.",
+      "translation": "事实证明，它对许多人的生活产生了积极的影响。",
+      "english": "It has proved to be a positive influence on the lives of many people.",
       "vocabulary": [
-        [
-          "They",
-          "它们",
-          "word"
-        ],
-        [
-          "use",
-          "使用",
-          "word"
-        ],
-        [
-          "the same flag",
-          "同一面国旗",
-          "phrase"
-        ],
-        [
-          "known as",
-          "被称为；以……闻名",
-          "phrase"
-        ],
-        [
-          "the Union Jack",
-          "英国国旗；米字旗",
-          "phrase"
-        ],
-        [
-          "as well as",
-          "也；以及；除了……还",
-          "phrase"
-        ],
-        [
-          "share",
-          "共享；共同拥有",
-          "word"
-        ],
-        [
-          "the same currency",
-          "相同的货币；共同的货币",
-          "phrase"
-        ],
-        [
-          "military defence",
-          "军事防御",
-          "phrase"
-        ]
+        {
+          "english": "has proved to be",
+          "chinese": "已经证明是；事实证明",
+          "type": "phrase"
+        },
+        {
+          "english": "positive influence",
+          "chinese": "积极的影响",
+          "type": "phrase"
+        },
+        {
+          "english": "on the lives of",
+          "chinese": "对……的生活",
+          "type": "phrase"
+        },
+        {
+          "english": "many people",
+          "chinese": "许多人",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "然而，它们之间也存在一些差异。",
-      "english": "However, they also have some differences.",
+      "translation": "正如一位虚拟合唱团成员所说：“音乐帮助我……忘记烦恼。有了音乐，我就变成了另一个人。”",
+      "english": "As one virtual choir member said, “Music helps me to ... forget my problems. With music, I become someone else.”",
       "vocabulary": [
-        [
-          "However",
-          "然而；不过",
-          "word"
-        ],
-        [
-          "also",
-          "也",
-          "word"
-        ],
-        [
-          "have",
-          "有；存在",
-          "word"
-        ],
-        [
-          "some differences",
-          "一些差异",
-          "phrase"
-        ]
+        {
+          "english": "As ... said",
+          "chinese": "正如……所说",
+          "type": "phrase"
+        },
+        {
+          "english": "virtual choir member",
+          "chinese": "虚拟合唱团成员",
+          "type": "phrase"
+        },
+        {
+          "english": "Music helps me to",
+          "chinese": "音乐帮助我……",
+          "type": "phrase"
+        },
+        {
+          "english": "forget",
+          "chinese": "忘记",
+          "type": "word"
+        },
+        {
+          "english": "my problems",
+          "chinese": "我的烦恼；我的问题",
+          "type": "phrase"
+        },
+        {
+          "english": "With music",
+          "chinese": "有了音乐；伴随着音乐",
+          "type": "phrase"
+        },
+        {
+          "english": "become",
+          "chinese": "变成；成为",
+          "type": "word"
+        },
+        {
+          "english": "someone else",
+          "chinese": "另一个人",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "例如，英格兰、威尔士、苏格兰和北爱尔兰都有各自不同的教育制度和法律制度。",
-      "english": "For example, England, Wales, Scotland, and Northern Ireland all have different education systems and legal systems.",
+      "translation": "虚拟合唱团是屡获殊荣的作曲家和指挥家埃里克·惠特克的创意。",
+      "english": "The virtual choir was the idea of award-winning composer and conductor Eric Whitacre.",
       "vocabulary": [
-        [
-          "For example",
-          "例如",
-          "phrase"
-        ],
-        [
-          "England",
-          "英格兰",
-          "word"
-        ],
-        [
-          "Wales",
-          "威尔士",
-          "word"
-        ],
-        [
-          "Scotland",
-          "苏格兰",
-          "word"
-        ],
-        [
-          "Northern Ireland",
-          "北爱尔兰",
-          "phrase"
-        ],
-        [
-          "all have",
-          "都拥有；都有",
-          "phrase"
-        ],
-        [
-          "different",
-          "不同的",
-          "word"
-        ],
-        [
-          "education systems",
-          "教育制度；教育体系",
-          "phrase"
-        ],
-        [
-          "and",
-          "和；以及",
-          "word"
-        ],
-        [
-          "legal systems",
-          "法律制度；司法体系",
-          "phrase"
-        ]
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        },
+        {
+          "english": "was the idea of",
+          "chinese": "是……的创意",
+          "type": "phrase"
+        },
+        {
+          "english": "award-winning",
+          "chinese": "获奖的",
+          "type": "word"
+        },
+        {
+          "english": "composer",
+          "chinese": "作曲家",
+          "type": "word"
+        },
+        {
+          "english": "and conductor",
+          "chinese": "以及指挥家",
+          "type": "phrase"
+        },
+        {
+          "english": "Eric Whitacre",
+          "chinese": "埃里克·惠特克",
+          "type": "name"
+        }
       ]
     },
     {
-      "translation": "它们也有各自的传统，例如不同的国家纪念日和民族特色美食。",
-      "english": "They also have their own traditions, like their own national days and national dishes.",
+      "translation": "惠特克于1970年1月2日出生在美国，1988年开始在内华达大学学习音乐。",
+      "english": "Born in the USA on 2 January 1970, Whitacre began studying music at the University of Nevada in 1988.",
       "vocabulary": [
-        [
-          "They",
-          "它们",
-          "word"
-        ],
-        [
-          "also",
-          "也",
-          "word"
-        ],
-        [
-          "their own",
-          "它们自己的",
-          "phrase"
-        ],
-        [
-          "traditions",
-          "传统",
-          "word"
-        ],
-        [
-          "like",
-          "例如；像",
-          "word"
-        ],
-        [
-          "national days",
-          "国家纪念日；国庆日",
-          "phrase"
-        ],
-        [
-          "national dishes",
-          "民族特色菜肴；传统美食",
-          "phrase"
-        ]
+        {
+          "english": "Born in the USA",
+          "chinese": "出生于美国",
+          "type": "phrase"
+        },
+        {
+          "english": "on 2 January 1970",
+          "chinese": "于1970年1月2日",
+          "type": "phrase"
+        },
+        {
+          "english": "began studying",
+          "chinese": "开始学习",
+          "type": "phrase"
+        },
+        {
+          "english": "music",
+          "chinese": "音乐",
+          "type": "word"
+        },
+        {
+          "english": "at the University of Nevada",
+          "chinese": "在内华达大学",
+          "type": "phrase"
+        },
+        {
+          "english": "in 1988",
+          "chinese": "在1988年",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "甚至在世界杯等足球赛事中，它们也各自拥有自己的足球代表队！",
-      "english": "And they even have their own football teams for competitions like the World Cup!",
+      "translation": "当他为大学合唱团演唱时，他爱上了莫扎特的古典音乐。",
+      "english": "He fell in love with Mozart’s classical music when he sang for the university choir.",
       "vocabulary": [
-        [
-          "And",
-          "而且；并且",
-          "word"
-        ],
-        [
-          "even",
-          "甚至",
-          "word"
-        ],
-        [
-          "have",
-          "拥有",
-          "word"
-        ],
-        [
-          "their own",
-          "它们自己的",
-          "phrase"
-        ],
-        [
-          "football teams",
-          "足球队",
-          "phrase"
-        ],
-        [
-          "for competitions",
-          "参加比赛；用于赛事",
-          "phrase"
-        ],
-        [
-          "like",
-          "例如；像",
-          "word"
-        ],
-        [
-          "the World Cup",
-          "世界杯",
-          "phrase"
-        ]
+        {
+          "english": "fell in love with",
+          "chinese": "爱上",
+          "type": "phrase"
+        },
+        {
+          "english": "Mozart’s",
+          "chinese": "莫扎特的",
+          "type": "word"
+        },
+        {
+          "english": "classical music",
+          "chinese": "古典音乐",
+          "type": "phrase"
+        },
+        {
+          "english": "when",
+          "chinese": "当……时",
+          "type": "word"
+        },
+        {
+          "english": "sang",
+          "chinese": "唱歌；演唱",
+          "type": "word"
+        },
+        {
+          "english": "for the university choir",
+          "chinese": "为大学合唱团演唱",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "英国拥有悠久而有趣的历史，探索这段历史能够帮助你更深入地了解这个国家。",
-      "english": "The United Kingdom has a long and interesting history to explore, which can help you understand much more about the country and its traditions.",
+      "translation": "受到这段音乐的感动，他说：“那就像第一次看见色彩一样。”",
+      "english": "Moved by this music, he said, “It was like seeing color for the first time.”",
       "vocabulary": [
-        [
-          "The United Kingdom",
-          "联合王国；英国",
-          "phrase"
-        ],
-        [
-          "has",
-          "拥有；有",
-          "word"
-        ],
-        [
-          "a long and interesting history",
-          "一段悠久而有趣的历史",
-          "phrase"
-        ],
-        [
-          "to explore",
-          "值得探索；去探索",
-          "phrase"
-        ],
-        [
-          "which can help you",
-          "这能够帮助你",
-          "phrase"
-        ],
-        [
-          "understand",
-          "理解；了解",
-          "word"
-        ],
-        [
-          "much more about",
-          "更多地了解；更深入地了解",
-          "phrase"
-        ],
-        [
-          "the country",
-          "这个国家",
-          "phrase"
-        ],
-        [
-          "and its traditions",
-          "以及它的传统",
-          "phrase"
-        ]
+        {
+          "english": "Moved by",
+          "chinese": "被……感动",
+          "type": "phrase"
+        },
+        {
+          "english": "this music",
+          "chinese": "这段音乐",
+          "type": "phrase"
+        },
+        {
+          "english": "he said",
+          "chinese": "他说",
+          "type": "phrase"
+        },
+        {
+          "english": "It was like",
+          "chinese": "这就像",
+          "type": "phrase"
+        },
+        {
+          "english": "seeing color",
+          "chinese": "看到色彩",
+          "type": "phrase"
+        },
+        {
+          "english": "for the first time",
+          "chinese": "第一次",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "无论你走到英国的哪个地方，几乎都能发现四个不同民族在历史上不同时期统治这片土地所留下的痕迹。",
-      "english": "Almost everywhere you go in the UK, you will be surrounded by evidence of four different groups of people who took over at different times throughout history.",
+      "translation": "他于1995年大学毕业，随后于1997年在纽约的茱莉亚学院获得音乐作曲硕士学位。",
+      "english": "He graduated from university in 1995, and then received a master’s degree in musical composition from the Juilliard School in New York in 1997.",
       "vocabulary": [
-        [
-          "Almost everywhere",
-          "几乎到处；几乎每个地方",
-          "phrase"
-        ],
-        [
-          "you go",
-          "你所到之处",
-          "phrase"
-        ],
-        [
-          "in the UK",
-          "在英国",
-          "phrase"
-        ],
-        [
-          "will be surrounded by",
-          "将被……包围；到处都是",
-          "phrase"
-        ],
-        [
-          "evidence of",
-          "……的证据；……留下的痕迹",
-          "phrase"
-        ],
-        [
-          "four different groups of people",
-          "四个不同的民族群体",
-          "phrase"
-        ],
-        [
-          "who took over",
-          "曾经接管；曾经统治",
-          "phrase"
-        ],
-        [
-          "at different times",
-          "在不同时期",
-          "phrase"
-        ],
-        [
-          "throughout history",
-          "纵观历史；在整个历史过程中",
-          "phrase"
-        ]
+        {
+          "english": "graduated from university",
+          "chinese": "大学毕业",
+          "type": "phrase"
+        },
+        {
+          "english": "in 1995",
+          "chinese": "在1995年",
+          "type": "phrase"
+        },
+        {
+          "english": "and then",
+          "chinese": "然后；随后",
+          "type": "phrase"
+        },
+        {
+          "english": "received",
+          "chinese": "获得",
+          "type": "word"
+        },
+        {
+          "english": "a master’s degree",
+          "chinese": "硕士学位",
+          "type": "phrase"
+        },
+        {
+          "english": "in musical composition",
+          "chinese": "音乐作曲专业",
+          "type": "phrase"
+        },
+        {
+          "english": "from the Juilliard School",
+          "chinese": "从茱莉亚学院；在茱莉亚学院",
+          "type": "phrase"
+        },
+        {
+          "english": "in New York",
+          "chinese": "在纽约",
+          "type": "phrase"
+        },
+        {
+          "english": "in 1997",
+          "chinese": "在1997年",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "第一个民族是罗马人，他们在公元1世纪来到这里。",
-      "english": "The first group, the Romans, came in the first century.",
+      "translation": "在接下来的10年里，惠特克的原创作品开始在合唱团和歌手中变得相当受欢迎。",
+      "english": "Over the next 10 years, Whitacre’s original compositions began to become quite popular among choirs and singers.",
       "vocabulary": [
-        [
-          "The first group",
-          "第一个群体；第一批人",
-          "phrase"
-        ],
-        [
-          "the Romans",
-          "罗马人",
-          "phrase"
-        ],
-        [
-          "came",
-          "来到",
-          "word"
-        ],
-        [
-          "in the first century",
-          "在公元1世纪",
-          "phrase"
-        ]
+        {
+          "english": "Over the next 10 years",
+          "chinese": "在接下来的10年里",
+          "type": "phrase"
+        },
+        {
+          "english": "original compositions",
+          "chinese": "原创作品",
+          "type": "phrase"
+        },
+        {
+          "english": "began to",
+          "chinese": "开始",
+          "type": "phrase"
+        },
+        {
+          "english": "become",
+          "chinese": "变得",
+          "type": "word"
+        },
+        {
+          "english": "quite popular",
+          "chinese": "相当受欢迎",
+          "type": "phrase"
+        },
+        {
+          "english": "among",
+          "chinese": "在……之中",
+          "type": "word"
+        },
+        {
+          "english": "choirs and singers",
+          "chinese": "合唱团和歌手",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "他们取得的重大成就包括修建城镇和道路。",
-      "english": "Some of their great achievements included building towns and roads.",
+      "translation": "这促成了虚拟合唱团的诞生。",
+      "english": "This led to the creation of the virtual choir.",
       "vocabulary": [
-        [
-          "Some of",
-          "……中的一些",
-          "phrase"
-        ],
-        [
-          "their",
-          "他们的",
-          "word"
-        ],
-        [
-          "great achievements",
-          "重大成就",
-          "phrase"
-        ],
-        [
-          "included",
-          "包括",
-          "word"
-        ],
-        [
-          "building",
-          "建造；修建",
-          "word"
-        ],
-        [
-          "towns",
-          "城镇",
-          "word"
-        ],
-        [
-          "and",
-          "和",
-          "word"
-        ],
-        [
-          "roads",
-          "道路",
-          "word"
-        ]
+        {
+          "english": "This",
+          "chinese": "这",
+          "type": "word"
+        },
+        {
+          "english": "led to",
+          "chinese": "促成；导致",
+          "type": "phrase"
+        },
+        {
+          "english": "the creation of",
+          "chinese": "……的诞生；……的创建",
+          "type": "phrase"
+        },
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "接下来，盎格鲁-撒克逊人在公元5世纪到来。",
-      "english": "Next, the Anglo-Saxons arrived in the fifth century.",
+      "translation": "2009年，惠特克收到了一段女孩演唱他某部作品的视频。",
+      "english": "In 2009, Whitacre received a video of a girl who was singing one of his works.",
       "vocabulary": [
-        [
-          "Next",
-          "接下来；其次",
-          "word"
-        ],
-        [
-          "the Anglo-Saxons",
-          "盎格鲁-撒克逊人",
-          "phrase"
-        ],
-        [
-          "arrived",
-          "到达；到来",
-          "word"
-        ],
-        [
-          "in the fifth century",
-          "在公元5世纪",
-          "phrase"
-        ]
+        {
+          "english": "In 2009",
+          "chinese": "在2009年",
+          "type": "phrase"
+        },
+        {
+          "english": "received",
+          "chinese": "收到",
+          "type": "word"
+        },
+        {
+          "english": "a video of",
+          "chinese": "一段……的视频",
+          "type": "phrase"
+        },
+        {
+          "english": "a girl",
+          "chinese": "一个女孩",
+          "type": "phrase"
+        },
+        {
+          "english": "who was singing",
+          "chinese": "正在演唱……的",
+          "type": "phrase"
+        },
+        {
+          "english": "one of his works",
+          "chinese": "他的作品之一",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "他们奠定了英语语言的基础，并改变了人们建造房屋的方式。",
-      "english": "They introduced the beginnings of the English language, and changed the way people built houses.",
+      "translation": "受到启发后，他邀请粉丝们制作视频，然后他将这些视频合并成一场演出。",
+      "english": "Inspired, he asked his fans to make videos, which he then joined together into one performance.",
       "vocabulary": [
-        [
-          "They",
-          "他们",
-          "word"
-        ],
-        [
-          "introduced",
-          "引入；带来了",
-          "word"
-        ],
-        [
-          "the beginnings of",
-          "……的开端；……的雏形",
-          "phrase"
-        ],
-        [
-          "the English language",
-          "英语",
-          "phrase"
-        ],
-        [
-          "and",
-          "并且",
-          "word"
-        ],
-        [
-          "changed",
-          "改变了",
-          "word"
-        ],
-        [
-          "the way",
-          "方式；方法",
-          "phrase"
-        ],
-        [
-          "people",
-          "人们",
-          "word"
-        ],
-        [
-          "built houses",
-          "建造房屋",
-          "phrase"
-        ]
+        {
+          "english": "Inspired",
+          "chinese": "受到启发",
+          "type": "word"
+        },
+        {
+          "english": "asked his fans to",
+          "chinese": "邀请/要求他的粉丝……",
+          "type": "phrase"
+        },
+        {
+          "english": "make videos",
+          "chinese": "制作视频",
+          "type": "phrase"
+        },
+        {
+          "english": "which",
+          "chinese": "这些视频（引导定语从句）",
+          "type": "word"
+        },
+        {
+          "english": "then",
+          "chinese": "然后",
+          "type": "word"
+        },
+        {
+          "english": "joined together",
+          "chinese": "合并在一起",
+          "type": "phrase"
+        },
+        {
+          "english": "into one performance",
+          "chinese": "成为一场演出",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "维京人在公元8世纪到来，他们留下了大量新的词汇，以及英国许多地方的地名。",
-      "english": "The Vikings came in the eighth century, left behind lots of new vocabulary, and also the names of many locations across the UK.",
+      "translation": "他的第一个虚拟合唱团“Lux Aurumque”有来自12个不同国家的185名歌手。",
+      "english": "His first virtual choir, “Lux Aurumque”, had 185 singers from 12 different countries.",
       "vocabulary": [
-        [
-          "The Vikings",
-          "维京人",
-          "phrase"
-        ],
-        [
-          "came",
-          "到来",
-          "word"
-        ],
-        [
-          "in the eighth century",
-          "在公元8世纪",
-          "phrase"
-        ],
-        [
-          "left behind",
-          "留下",
-          "phrase"
-        ],
-        [
-          "lots of",
-          "大量的；许多",
-          "phrase"
-        ],
-        [
-          "new vocabulary",
-          "新词汇",
-          "phrase"
-        ],
-        [
-          "and also",
-          "而且还；以及",
-          "phrase"
-        ],
-        [
-          "the names of",
-          "……的名称",
-          "phrase"
-        ],
-        [
-          "many locations",
-          "许多地点；许多地方",
-          "phrase"
-        ],
-        [
-          "across the UK",
-          "遍布英国各地",
-          "phrase"
-        ]
+        {
+          "english": "His first",
+          "chinese": "他的第一个",
+          "type": "phrase"
+        },
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        },
+        {
+          "english": "Lux Aurumque",
+          "chinese": "《光与金》（作品名）",
+          "type": "name"
+        },
+        {
+          "english": "had",
+          "chinese": "有；拥有",
+          "type": "word"
+        },
+        {
+          "english": "185 singers",
+          "chinese": "185名歌手",
+          "type": "phrase"
+        },
+        {
+          "english": "from",
+          "chinese": "来自",
+          "type": "word"
+        },
+        {
+          "english": "12 different countries",
+          "chinese": "12个不同的国家",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "最后一个民族是诺曼人。",
-      "english": "The last group were the Normans.",
+      "translation": "它在互联网上获得了数百万次观看。",
+      "english": "It has received millions of views on the Internet.",
       "vocabulary": [
-        [
-          "The last group",
-          "最后一个群体；最后一批人",
-          "phrase"
-        ],
-        [
-          "were",
-          "是（are的过去式）",
-          "word"
-        ],
-        [
-          "the Normans",
-          "诺曼人",
-          "phrase"
-        ]
+        {
+          "english": "has received",
+          "chinese": "已经获得",
+          "type": "phrase"
+        },
+        {
+          "english": "millions of",
+          "chinese": "数百万",
+          "type": "phrase"
+        },
+        {
+          "english": "views",
+          "chinese": "观看次数",
+          "type": "word"
+        },
+        {
+          "english": "on the Internet",
+          "chinese": "在互联网上",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "他们在11世纪著名的黑斯廷斯战役之后征服了英格兰。",
-      "english": "They conquered England after the well-known Battle of Hastings in the 11th century.",
+      "translation": "从那以后，虚拟合唱团已经成为一种全球性的现象。",
+      "english": "Since then, the virtual choir has become a worldwide phenomenon.",
       "vocabulary": [
-        [
-          "They",
-          "他们",
-          "word"
-        ],
-        [
-          "conquered",
-          "征服了",
-          "word"
-        ],
-        [
-          "England",
-          "英格兰",
-          "word"
-        ],
-        [
-          "after",
-          "在……之后",
-          "word"
-        ],
-        [
-          "well-known",
-          "著名的；众所周知的",
-          "word"
-        ],
-        [
-          "the Battle of Hastings",
-          "黑斯廷斯战役",
-          "phrase"
-        ],
-        [
-          "in the 11th century",
-          "在11世纪",
-          "phrase"
-        ]
+        {
+          "english": "Since then",
+          "chinese": "从那以后",
+          "type": "phrase"
+        },
+        {
+          "english": "has become",
+          "chinese": "已经成为",
+          "type": "phrase"
+        },
+        {
+          "english": "worldwide",
+          "chinese": "全球的",
+          "type": "word"
+        },
+        {
+          "english": "phenomenon",
+          "chinese": "现象",
+          "type": "word"
+        }
       ]
     },
     {
-      "translation": "诺曼人在英格兰各地修建了许多城堡，并对法律制度进行了改革。",
-      "english": "They had castles built all around England, and made changes to the legal system.",
+      "translation": "惠特克接下来的尝试是联合国儿童基金会虚拟青年合唱团，该合唱团于2014年7月23日在英国首次登台演出。",
+      "english": "Whitacre’s next effort was the Virtual Youth Choir for UNICEF, which was first seen on stage on 23 July 2014 in the UK.",
       "vocabulary": [
-        [
-          "They",
-          "他们",
-          "word"
-        ],
-        [
-          "had ... built",
-          "让人建造；修建了",
-          "phrase"
-        ],
-        [
-          "castles",
-          "城堡",
-          "word"
-        ],
-        [
-          "all around England",
-          "遍布英格兰各地",
-          "phrase"
-        ],
-        [
-          "and",
-          "并且",
-          "word"
-        ],
-        [
-          "made changes to",
-          "对……作出改变；改革",
-          "phrase"
-        ],
-        [
-          "the legal system",
-          "法律制度",
-          "phrase"
-        ]
+        {
+          "english": "Whitacre’s next effort",
+          "chinese": "惠特克接下来的尝试",
+          "type": "phrase"
+        },
+        {
+          "english": "Virtual Youth Choir",
+          "chinese": "虚拟青年合唱团",
+          "type": "phrase"
+        },
+        {
+          "english": "for UNICEF",
+          "chinese": "为联合国儿童基金会",
+          "type": "phrase"
+        },
+        {
+          "english": "which",
+          "chinese": "该合唱团（引导定语从句）",
+          "type": "word"
+        },
+        {
+          "english": "was first seen on stage",
+          "chinese": "首次登台演出",
+          "type": "phrase"
+        },
+        {
+          "english": "on 23 July 2014",
+          "chinese": "于2014年7月23日",
+          "type": "phrase"
+        },
+        {
+          "english": "in the UK",
+          "chinese": "在英国",
+          "type": "phrase"
+        }
       ]
     },
     {
-      "translation": "由于诺曼人来自法国，因此，许多法语词汇也逐渐进入了英语。",
-      "english": "The Normans were French, so many French words slowly entered into the English language.",
+      "translation": "总共有来自80个国家的2,292名年轻人参与演唱了惠特克的歌曲《What If》。",
+      "english": "Altogether, 2,292 young people from 80 countries joined in to sing Whitacre’s song “What If”.",
       "vocabulary": [
-        [
-          "The Normans",
-          "诺曼人",
-          "phrase"
-        ],
-        [
-          "were French",
-          "是法国人；来自法国",
-          "phrase"
-        ],
-        [
-          "so",
-          "因此；所以",
-          "word"
-        ],
-        [
-          "many",
-          "许多",
-          "word"
-        ],
-        [
-          "French words",
-          "法语词汇",
-          "phrase"
-        ],
-        [
-          "slowly",
-          "逐渐地；慢慢地",
-          "word"
-        ],
-        [
-          "entered into",
-          "进入；融入",
-          "phrase"
-        ],
-        [
-          "the English language",
-          "英语",
-          "phrase"
-        ]
+        {
+          "english": "Altogether",
+          "chinese": "总共；合计",
+          "type": "word"
+        },
+        {
+          "english": "2,292 young people",
+          "chinese": "2,292名年轻人",
+          "type": "phrase"
+        },
+        {
+          "english": "from 80 countries",
+          "chinese": "来自80个国家",
+          "type": "phrase"
+        },
+        {
+          "english": "joined in",
+          "chinese": "参与；加入",
+          "type": "phrase"
+        },
+        {
+          "english": "to sing",
+          "chinese": "去演唱",
+          "type": "phrase"
+        },
+        {
+          "english": "Whitacre’s song",
+          "chinese": "惠特克的歌曲",
+          "type": "phrase"
+        },
+        {
+          "english": "What If",
+          "chinese": "《如果……会怎样》（歌名）",
+          "type": "name"
+        }
       ]
     },
     {
-      "translation": "关于英国有趣的历史和文化，还有许多值得我们学习的内容。",
-      "english": "There is so much more to learn about the interesting history and culture of the United Kingdom.",
+      "translation": "虚拟合唱团是一种很棒的方式，让世界各地的人们用同一个声音歌唱，从而让世界变得更加美好。",
+      "english": "The virtual choir is a wonderful way for people around the world to sing with one voice and thus make the world a better place.",
       "vocabulary": [
-        [
-          "There is",
-          "有；存在",
-          "phrase"
-        ],
-        [
-          "so much more",
-          "还有多得多的内容",
-          "phrase"
-        ],
-        [
-          "to learn about",
-          "值得了解；可以学习",
-          "phrase"
-        ],
-        [
-          "the interesting history and culture",
-          "有趣的历史和文化",
-          "phrase"
-        ],
-        [
-          "of the United Kingdom",
-          "英国的",
-          "phrase"
-        ]
-      ]
-    },
-    {
-      "translation": "了解这个国家的历史，会让你的英国之旅更加愉快。",
-      "english": "Studying the history of the country will make your visit much more enjoyable.",
-      "vocabulary": [
-        [
-          "Studying",
-          "学习；研究",
-          "word"
-        ],
-        [
-          "the history of",
-          "……的历史",
-          "phrase"
-        ],
-        [
-          "the country",
-          "这个国家",
-          "phrase"
-        ],
-        [
-          "will make",
-          "将使；会让",
-          "phrase"
-        ],
-        [
-          "your visit",
-          "你的访问；你的旅行",
-          "phrase"
-        ],
-        [
-          "much more enjoyable",
-          "更加愉快",
-          "phrase"
-        ]
-      ]
-    },
-    {
-      "translation": "首都伦敦是一个很好的起点，因为它是一座古老的港口城市，其历史可以追溯到罗马时代。",
-      "english": "The capital city London is a great place to start, as it is an ancient port city that has a history dating all the way back to Roman times.",
-      "vocabulary": [
-        [
-          "The capital city",
-          "首都城市",
-          "phrase"
-        ],
-        [
-          "London",
-          "伦敦",
-          "word"
-        ],
-        [
-          "a great place to start",
-          "一个很好的起点",
-          "phrase"
-        ],
-        [
-          "as",
-          "因为；由于",
-          "word"
-        ],
-        [
-          "an ancient port city",
-          "一座古老的港口城市",
-          "phrase"
-        ],
-        [
-          "that has a history",
-          "它有着一段历史",
-          "phrase"
-        ],
-        [
-          "dating back to",
-          "追溯到",
-          "phrase"
-        ],
-        [
-          "all the way back to",
-          "一直追溯到",
-          "phrase"
-        ],
-        [
-          "Roman times",
-          "罗马时代",
-          "phrase"
-        ]
-      ]
-    },
-    {
-      "translation": "那里有数不胜数的历史遗迹值得探索，还有许多博物馆，收藏着来自英国各地的古代文物。",
-      "english": "There are countless historic sites to explore, and lots of museums with ancient relics from all over the UK.",
-      "vocabulary": [
-        [
-          "There are",
-          "有；存在",
-          "phrase"
-        ],
-        [
-          "countless",
-          "数不胜数的",
-          "word"
-        ],
-        [
-          "historic sites",
-          "历史遗迹；历史古迹",
-          "phrase"
-        ],
-        [
-          "to explore",
-          "值得探索；供人参观",
-          "phrase"
-        ],
-        [
-          "and",
-          "以及；而且",
-          "word"
-        ],
-        [
-          "lots of",
-          "许多；大量的",
-          "phrase"
-        ],
-        [
-          "museums",
-          "博物馆",
-          "word"
-        ],
-        [
-          "with",
-          "带有；拥有",
-          "word"
-        ],
-        [
-          "ancient relics",
-          "古代文物；古物",
-          "phrase"
-        ],
-        [
-          "from all over",
-          "来自……各地",
-          "phrase"
-        ],
-        [
-          "the UK",
-          "英国",
-          "phrase"
-        ]
-      ]
-    },
-    {
-      "translation": "英国是一个将历史与现代文化巧妙融合的迷人国度，既保留了古老的传统，也拥有新的文化习俗。",
-      "english": "The UK is a fascinating mix of history and modern culture, with both new and old traditions.",
-      "vocabulary": [
-        [
-          "The UK",
-          "英国；联合王国",
-          "phrase"
-        ],
-        [
-          "is",
-          "是",
-          "word"
-        ],
-        [
-          "a fascinating mix of",
-          "……的迷人融合；……的精彩结合",
-          "phrase"
-        ],
-        [
-          "history",
-          "历史",
-          "word"
-        ],
-        [
-          "and",
-          "和",
-          "word"
-        ],
-        [
-          "modern culture",
-          "现代文化",
-          "phrase"
-        ],
-        [
-          "with both ... and ...",
-          "既有……又有……",
-          "phrase"
-        ],
-        [
-          "new and old traditions",
-          "新旧传统",
-          "phrase"
-        ]
-      ]
-    },
-    {
-      "translation": "如果你留心观察，就会惊喜地发现，你能够同时看到它的过去与现在。",
-      "english": "If you keep your eyes open, you will be surprised to find that you can see both its past and its present.",
-      "vocabulary": [
-        [
-          "If",
-          "如果",
-          "word"
-        ],
-        [
-          "keep your eyes open",
-          "留心观察；保持警觉",
-          "phrase"
-        ],
-        [
-          "you will be surprised to find",
-          "你会惊喜地发现",
-          "phrase"
-        ],
-        [
-          "that",
-          "……（引导宾语从句）",
-          "word"
-        ],
-        [
-          "you can see",
-          "你能够看到",
-          "phrase"
-        ],
-        [
-          "both ... and ...",
-          "既……又……；两者都",
-          "phrase"
-        ],
-        [
-          "its past",
-          "它的过去",
-          "phrase"
-        ],
-        [
-          "and its present",
-          "以及它的现在",
-          "phrase"
-        ]
+        {
+          "english": "virtual choir",
+          "chinese": "虚拟合唱团",
+          "type": "phrase"
+        },
+        {
+          "english": "a wonderful way",
+          "chinese": "一种很棒的方式",
+          "type": "phrase"
+        },
+        {
+          "english": "people around the world",
+          "chinese": "世界各地的人们",
+          "type": "phrase"
+        },
+        {
+          "english": "sing with one voice",
+          "chinese": "用同一个声音歌唱；齐声歌唱",
+          "type": "phrase"
+        },
+        {
+          "english": "thus",
+          "chinese": "因此；从而",
+          "type": "word"
+        },
+        {
+          "english": "make the world a better place",
+          "chinese": "让世界变得更美好",
+          "type": "phrase"
+        }
       ]
     }
   ]
